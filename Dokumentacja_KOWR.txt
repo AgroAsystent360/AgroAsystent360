@@ -1,0 +1,16 @@
+
+AGRO-ASYSTENT 360 – Dokumentacja tekstowa dla KOWR
+
+1. Cel projektu  
+Stworzenie kompleksowej aplikacji cyfryzującej gospodarstwo rolne.
+
+2. Funkcjonalności  
+- Kalkulator nawozowy  
+- Rejestr zabiegów  
+- Pracownicy  
+- Mapa pól  
+- Diagnostyka AI  
+- Powiadomienia o naborach
+
+3. Etapy wdrożenia  
+Polska → UE → Pełna integracja z systemami rolniczymi.
